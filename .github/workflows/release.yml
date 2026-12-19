@@ -55,7 +55,7 @@ jobs:
       - name: Scan the release binaries with VirusTotal
         id: vt
         if: env.VT_API_KEY != ''
-        uses: crazy-max/ghaction-virustotal@v5.0.0
+        uses: crazy-max/ghaction-virustotal@v5.1.0
         with:
           vt_api_key: ${{ secrets.VT_API_KEY }}
           files: dist/multidig_*
